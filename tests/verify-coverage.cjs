@@ -188,7 +188,7 @@ async function main() {
     assert.equal(await page.locator('[data-benchmark-id="aa-intelligence-index"]').count(), 0);
     assert.match(await latestAA.locator(".mini-graph").textContent(), /Claude Fable 5.2/);
     assert.equal(await latestAA.getAttribute("href"), "results.html?benchmark=aa-intelligence-index-v501-2026-11-23");
-    assert.equal(await page.locator('[data-benchmark-id="webdev-arena-frontend-2026-11-22"]').count(), 1);
+    assert.equal(await page.locator('[data-benchmark-id="webdev-arena-frontend-2026-11-23"]').count(), 1);
     assert.equal(await page.locator('[data-benchmark-id="healthbench-professional-november-deployment"]').count(), 1);
     await latestAA.click();
     await page.locator(".coverage-chart").waitFor();
@@ -228,12 +228,12 @@ async function main() {
     assert.match(await page.locator('.explanations').innerText(),/no call cap/);
     await go("benchmarks.html");
     await page.getByLabel("Results history").selectOption("all");
-    assert.equal(await page.locator(".benchmark-card").count(), 115);
+    assert.equal(await page.locator(".benchmark-card").count(), 121);
     assert.equal(await page.locator('[data-benchmark-id="aa-intelligence-index"]').count(), 1);
     assert.equal(await page.locator('[data-benchmark-id="aa-intelligence-index-2026-11-02"]').count(), 1);
-    assert.equal(await page.locator(".mini-graph svg").count(), 106);
+    assert.equal(await page.locator(".mini-graph svg").count(), 112);
     pass(
-      "Default gallery groups result families without empty cards; all 115 direct cards remain accessible, including all 20 discovery IDs",
+      "Default gallery groups result families without empty cards; all 121 direct cards remain accessible, including all 20 discovery IDs",
     );
     for (const card of coverage.cards) {
       await go("results.html?benchmark=" + card.id);
@@ -262,7 +262,7 @@ async function main() {
       }
     }
     pass(
-      "All 81 added or refreshed charts open, explain the test, support keyboard selection, expose exact tables and preserve safe HTTPS source links",
+      "All 87 added or refreshed charts open, explain the test, support keyboard selection, expose exact tables and preserve safe HTTPS source links",
     );
     await go("results.html?benchmark=designarena-website-2026-11-02");
     assert.equal(await page.locator(".chart-table tbody tr").count(),15);
