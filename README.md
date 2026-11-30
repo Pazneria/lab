@@ -4,6 +4,8 @@ A source-backed gallery of **103 individual cards**, grouped into **69 benchmark
 
 The page preserves all **20 original discovery records**, their 51 URLs and 30 null metric definitions. The original **18 result rows and seven graph views**, 340 standard rows, frontend packet and expanded community source records remain unchanged. The new coverage input adds 319 primary rows, 81 selected first-wave observations and 1,392 RuneBench skill summaries for 87 configurations. No global score, cross-benchmark rank or missing-value zero is introduced. Selected cohorts are clearly incomplete, and source review dates remain separate from publication and evaluation dates.
 
+The [November 30 source refresh](docs/benchmark-refresh-2026-11-30.md) adds fresh frontend preference snapshots, Vals v1.1.1 functional browser results, two separate HealthBench Professional cohorts, and a simulated humanoid benchmark.
+
 The [November 2 AA and RoboDojo-RC follow-up](docs/BENCHMARK-FOLLOWUP-2026-11-02.md) adds Carbon Medium to a current AA v5 selection and a separate real-robot partial-progress comparison.
 
 The [November 2 source refresh](docs/BENCHMARK-REFRESH-2026-11-02.md) adds a dated DesignArena Website preference comparison, the October 30 Vals Index v2.2 table and separate LADDER robotics cohorts, with uncertainty and source-specific cost limitations.

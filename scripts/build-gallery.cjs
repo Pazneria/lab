@@ -94,7 +94,10 @@ assert.deepEqual(read("data/gallery-metadata-2026-11-16.json"), november16.metad
 const november23 = require("./build-gallery-refresh-2026-11-23.cjs")();
 assert.deepEqual(read("data/gallery-refresh-projection-2026-11-23.json"), november23.projection);
 assert.deepEqual(read("data/gallery-metadata-2026-11-23.json"), november23.metadata);
-const cardMetadata = november23.metadata;
+const november30 = require("./build-gallery-refresh-2026-11-30.cjs")();
+assert.deepEqual(read("data/gallery-refresh-projection-2026-11-30.json"), november30.projection);
+assert.deepEqual(read("data/gallery-metadata-2026-11-30.json"), november30.metadata);
+const cardMetadata = november30.metadata;
 assert.deepEqual(
   read("data/gallery-metadata-2026-10-05.json"),
   archivedMetadata,
@@ -300,7 +303,7 @@ const output = {
   frontend,
   supplement,
   cardMetadata,
-  coverage: november23.coverage,
+  coverage: november30.coverage,
   expanded: normalizeDisplayText({ ...community, medical }),
   provenance: {
     input:
@@ -319,6 +322,7 @@ const output = {
       ...followup.projection.source_files,
       ...november16.projection.source_files,
       ...november23.projection.source_files,
+      ...november30.projection.source_files,
       "data/current-reasoning-epoch.json",
       "data/current-mmmu-pro.original.json",
       "data/current-coding.original.json",
@@ -335,7 +339,7 @@ const output = {
       "data/coverage-research-2026-10-05/runebench-primary-summary.json",
     ],
     rendererContract: "data/coverage-renderer-contract-2026-10-05.json",
-    presentationMetadata: "data/gallery-metadata-2026-11-23.json",
+    presentationMetadata: "data/gallery-metadata-2026-11-30.json",
     frontendInputStatus: frontendInput.endsWith(".working.json")
       ? "Provisional renderer input reconstructed from retained packet fields; full original resend pending; numeric publication blocked"
       : "Original public research packet supplied directly by parent; not Library materialization",
@@ -351,6 +355,7 @@ for (const [id, patch] of Object.entries(november.notes)) output.notes[id] = { .
 for (const [id, patch] of Object.entries(followup.notes)) output.notes[id] = { ...output.notes[id], ...patch };
 for (const [id, patch] of Object.entries(november16.notes)) output.notes[id] = { ...output.notes[id], ...patch };
 for (const [id, patch] of Object.entries(november23.notes)) output.notes[id] = { ...output.notes[id], ...patch };
+for (const [id, patch] of Object.entries(november30.notes)) output.notes[id] = { ...output.notes[id], ...patch };
 assert.equal(
   read("data/gallery-renderer-contract-2026-10-05-audit.json").counts
     .totalCards,
@@ -377,8 +382,10 @@ if (process.argv.includes("--check"))
   );
 else fs.writeFileSync(path.join(root, "assets/gallery-data.js"), js);
 const evidence = {
-  cards: 115,
-  coverageCards: 81,
+  cards: Object.keys(cardMetadata.cards).length,
+  coverageCards: november30.coverage.cards.length,
+  november30InputSHA256: Object.fromEntries(november30.projection.source_files.map((p) => [p, sha(p)])),
+  november30ProjectionSHA256: sha("data/gallery-refresh-projection-2026-11-30.json"),
   november23InputSHA256: Object.fromEntries(november23.projection.source_files.map((p) => [p, sha(p)])),
   november23ProjectionSHA256: sha("data/gallery-refresh-projection-2026-11-23.json"),
   november16InputSHA256: Object.fromEntries(november16.projection.source_files.map((p) => [p, sha(p)])),

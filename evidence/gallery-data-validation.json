@@ -1,6 +1,11 @@
 {
-  "cards": 115,
-  "coverageCards": 81,
+  "cards": 121,
+  "coverageCards": 87,
+  "november30InputSHA256": {
+    "data/benchmark-refresh-2026-11-30/source-packet.json": "76469c1d6cae6e477350a5b1fecfec91aa5b218d4852e6b95e86f8f8f45f643c",
+    "data/benchmark-refresh-2026-11-30/evidence-manifest.json": "3d7529b344d3e52306151772442000f24ece96f3fbbfa155507f3cb13e9ba36d"
+  },
+  "november30ProjectionSHA256": "4b2fb1d1b8cc3a73bed91444929adb0c5fb5a8789c0ed69152765b427c888802",
   "november23InputSHA256": {
     "data/benchmark-refresh-2026-11-23/source-packet.json": "7481dc6cc82fb60b0ca969419a2d412c991a4115e75b96e7fcf7c45489ee0b7f",
     "data/benchmark-refresh-2026-11-23/evidence-manifest.json": "a71f79bf70a1d277d829df769250906cd2f267e5dcdbf2000c7f9930cd650d1d"
