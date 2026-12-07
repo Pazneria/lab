@@ -1,0 +1,10 @@
+# Lab benchmark source review, December 7, 2026
+
+Five charts, with 84 displayed rows across separate cohorts. No models were evaluated by the Lab. Exact test dates, run-level costs and harness details that are not published remain unfilled.
+
+- [WebDev Arena Frontend](https://arena.ai/leaderboard/code/webdev/frontend): 15 December 4 cost-frontier configurations (not the top 15 by rank). The full board lists 166 models and 928,620 votes.
+- [DesignArena Website HTML](https://www.designarena.ai/leaderboard/code/website): 12 entries from the non-agentic highlights panel, checked December 7. Scores are for that panel and not combined with other DesignArena panels, earlier ratings or WebDev Arena. [Design2Code](https://salt-nlp.github.io/Design2Code/) remains separate: historical scores for screenshot fidelity on 484 reference pages, no verified new scores of current models.
+- [Vals Vibe Code Bench](https://www.vals.ai/benchmarks/vibe-code-v1-1-1): December 3 leaderboard, 53 OpenHands configurations, including MiniMax-M4 (76.43%, 3.22 USD/test) and Ergo 1.0 (65.97%, 2.16 USD/test). New rows, not a new test version. Publisher-labelled per-test costs and times are retained; these are not substituted for v1.1 generation costs.
+- [Google MedGemma 2](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/): values for two variants in the clinical tool-use figure, with four separately selectable metrics. All are first-party benchmark scores, not clinical outcome evidence.
+- [Ai2 Molmo3 Table 9](https://allenai.org/papers/molmo3#page=13): on one physical DROID setup, Molmo3Bot-Img succeeded in 30/40 attempts versus 21/40 for MolmoBot-Img. These are sums of the four named tasks, ten trials per task per policy. Individual task counts are shown separately.
+- [Waymo's most recent safety dataset](https://waymo.com/safety/impact/) still ends June 2026. Its 271.3 million rider-only miles remain a separate kind of evidence from controlled physical or simulated manipulation.
