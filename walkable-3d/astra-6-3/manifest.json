@@ -1,5 +1,5 @@
 {
-  "message": "22 of 22 Astra 6.3 results: 21 playable, 1 failed to launch. These are unscored previews; the existing comparisons and votes are unchanged.",
+  "message": "22 Astra 6.3 results: 21 original builds launched, and 1 failed. The bedroom now also has a playable repair, shown separately from its original result. Existing comparisons and votes are unchanged.",
   "entries": [
     {
       "id": "astra63-01",
@@ -661,5 +661,17 @@
       "failed": false,
       "reason": ""
     }
-  ]
+  ],
+  "repairs": {
+    "astra63-15": {
+      "id": "astra63-15-repair",
+      "title": "Swallow House (repaired after the benchmark)",
+      "htmlSha256": "4f7ea2efedc46ee2a39e2bcbd52d41fcd8c2762824696f47b17a308ea3781aa2",
+      "readySelector": "body:not(:has(#wait)) canvas",
+      "webgl": "WebGL 2",
+      "resources": {},
+      "preview": "entries/astra63-15-repair/preview.jpg",
+      "note": "Launch fix after the benchmark: the texture code now uses Math.sin and Math.cos. The original still counts as a startup failure."
+    }
+  }
 }
