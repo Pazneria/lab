@@ -1,5 +1,5 @@
 {
-  "message": "First 6 of 22 Astra 6.3 scenes. These are unscored previews; the existing comparisons and votes are unchanged.",
+  "message": "12 of 22 Astra 6.3 scenes. These are unscored previews; the existing comparisons and votes are unchanged.",
   "entries": [
     {
       "id": "astra63-01",
@@ -94,6 +94,436 @@
       "compressedParts": [
         "scene-01.bin",
         "scene-02.bin"
+      ]
+    },
+    {
+      "id": "astra63-07",
+      "title": "Brutalist museum",
+      "promptId": "07",
+      "htmlSha256": "e3adf5e14e9166b1f844d64d42193e32250d76c0033c88cd3cf65e59098843fd",
+      "readySelector": "canvas",
+      "resources": {},
+      "route": "Entrance gallery → inspect first exhibits → ramp → circle main sculpture → return.",
+      "webgl": "WebGL 2",
+      "preview": "entries/astra63-07/preview.jpg",
+      "failed": false,
+      "reason": "Browser blocked early autofocus; entry click obtained pointer lock, scene responded to input and unloaded."
+    },
+    {
+      "id": "astra63-08",
+      "title": "Tidal boathouse",
+      "promptId": "08",
+      "htmlSha256": "7a6717076378a840e4b4c39e92321edab3d03dc0459f5bec1fa0df3bbdd4ae5a",
+      "readySelector": "canvas",
+      "resources": {},
+      "route": "Workshop → pier end → shore access → boat view → return.",
+      "webgl": "WebGL 2",
+      "preview": "entries/astra63-08/preview.jpg",
+      "failed": false,
+      "reason": ""
+    },
+    {
+      "id": "astra63-09",
+      "title": "Orbital maintenance bay",
+      "promptId": "09",
+      "htmlSha256": "34c3799010fda9635c93329c6442d3b6534378d3c144510e72de9d86bc12eb02",
+      "readySelector": "canvas",
+      "resources": {},
+      "route": "Main floor → circle machine → service alcove → stairs → elevated inspection view → return.",
+      "webgl": "WebGL 2",
+      "preview": "entries/astra63-09/preview.jpg",
+      "failed": false,
+      "reason": ""
+    },
+    {
+      "id": "astra63-10",
+      "title": "Hillside library",
+      "promptId": "10",
+      "htmlSha256": "41997ae74cb3f2897e654f5b9441282f5f152f7be708fb7a22518dcb466f2461",
+      "readySelector": "canvas",
+      "resources": {
+        "hostFetchAssets": [
+          {
+            "relativePath": "room.json",
+            "sha256": "d0c469e35d742c542ad424e8cca6d4b76ea31d1fc7aced1a1fefb9b8d4085104",
+            "bytes": 14370
+          },
+          {
+            "relativePath": "room.dat",
+            "sha256": "23cb45e4f7dbd18b0698c9c69da6dd975acdf312835d4a6afaf74cdd713d4b8b",
+            "bytes": 5384850
+          },
+          {
+            "relativePath": "art/bindings.jpg",
+            "sha256": "76cc28d17417ca9a16e239d50a44013d3edef899fa62b2900711e5bd4d175a6f",
+            "bytes": 2343158
+          },
+          {
+            "relativePath": "art/copse.webp",
+            "sha256": "b2e5ed2c5f612a85a41918ba4fa9d60dd75d9f6d91da156871bda4a293fe0c55",
+            "bytes": 163166
+          },
+          {
+            "relativePath": "art/country.jpg",
+            "sha256": "9e8287837435667b7d6382007c68a9bef0e606315b5a9c3ec7fc67d1bf744232",
+            "bytes": 1054282
+          },
+          {
+            "relativePath": "art/hide.jpg",
+            "sha256": "6d5f2273c655bc4f3ba2a3dd440e3e38bdf23cdcc8fd482c5d7bf80dede0cfb0",
+            "bytes": 455915
+          },
+          {
+            "relativePath": "art/kazak.jpg",
+            "sha256": "03c8defd64e27d0e1d91653ddb8e67538d82f1097ae2a8ed7525292058e2de3e",
+            "bytes": 1850856
+          },
+          {
+            "relativePath": "art/leaves.jpg",
+            "sha256": "e22b696e2e1595cedf2ab17cfd601893eb3239e43735c3b846d88a5be245b2ed",
+            "bytes": 97900
+          },
+          {
+            "relativePath": "art/lime.jpg",
+            "sha256": "2cd68a0e68c84d51f81134d1361f7588a3db237d962abcaa3b4d07dff3a0b821",
+            "bytes": 208776
+          },
+          {
+            "relativePath": "art/oak.jpg",
+            "sha256": "005232f35a6cad7259b5e9b6b941e7166a97812d138ff5a416c8f2ae207247e0",
+            "bytes": 743122
+          },
+          {
+            "relativePath": "art/pasture.jpg",
+            "sha256": "e172ec56ad3004d4d16819c9772f1d0cb1a4798b5e3c8659c22812c6b17e5ecb",
+            "bytes": 295387
+          },
+          {
+            "relativePath": "art/plates.jpg",
+            "sha256": "4647cfad242b47fed68d0a5bbb3324094121b94645840d084a4525a63c4bc428",
+            "bytes": 2747280
+          },
+          {
+            "relativePath": "art/runner.jpg",
+            "sha256": "7205eff6312d608dc25ba53e0f4df8642b60a3a6347971566104162cbf2204da",
+            "bytes": 684237
+          },
+          {
+            "relativePath": "art/tracery.jpg",
+            "sha256": "b48824eb483c734d7bd97ffcac18ab0fc1fe24a05d214d28b430f848d2953489",
+            "bytes": 666912
+          },
+          {
+            "relativePath": "THREE-LICENSE.txt",
+            "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+            "bytes": 1081
+          }
+        ]
+      },
+      "route": "Lower shelves → reading alcove → broad staircase → upper gallery → overlook → return.",
+      "webgl": "WebGL 2",
+      "preview": "entries/astra63-10/preview.jpg",
+      "failed": false,
+      "reason": "",
+      "hostFetchAssets": [
+        "room.json",
+        "room.dat",
+        "art/bindings.jpg",
+        "art/copse.webp",
+        "art/country.jpg",
+        "art/hide.jpg",
+        "art/kazak.jpg",
+        "art/leaves.jpg",
+        "art/lime.jpg",
+        "art/oak.jpg",
+        "art/pasture.jpg",
+        "art/plates.jpg",
+        "art/runner.jpg",
+        "art/tracery.jpg",
+        "THREE-LICENSE.txt"
+      ]
+    },
+    {
+      "id": "astra63-11",
+      "title": "Science and AI lab",
+      "promptId": "11",
+      "htmlSha256": "0511f4da3ba378b0b7a7e20d245e92df36bcedca95d0a6a9cdc2a88d3cba3c48",
+      "readySelector": "canvas",
+      "resources": {},
+      "route": "Entrance → circle the main instrument → perception-testing bench → motion-testing alcove → return view across the hall → entrance.",
+      "webgl": "WebGL 2",
+      "preview": "entries/astra63-11/preview.jpg",
+      "failed": false,
+      "reason": ""
+    },
+    {
+      "id": "astra63-12",
+      "title": "Neighborhood arcade",
+      "promptId": "12",
+      "htmlSha256": "c7a0c1422e6260ee2aa60d0b0174267fecbbc5020681841715c4f9971ba3bc59",
+      "readySelector": "canvas",
+      "resources": {
+        "hostFetchAssets": [
+          {
+            "relativePath": "vendor/THREE-LICENSE.txt",
+            "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+            "bytes": 1081
+          },
+          {
+            "relativePath": "room.pack",
+            "sha256": "9293968328b82b7b5be4ebeb00ebbe53509181d31ad422c7992a1b0d8977faa8",
+            "bytes": 5238869
+          },
+          {
+            "relativePath": "art/carpet.webp",
+            "sha256": "060894b3451620cb7e83d369ec4bce1734369cedb7008ffa3b47c8919e28e189",
+            "bytes": 504210
+          },
+          {
+            "relativePath": "art/crest.webp",
+            "sha256": "71c3a8f80e038addb5a45086c76fc9277c12c1473adb1815e988ee1c933d0957",
+            "bytes": 54316
+          },
+          {
+            "relativePath": "art/deck0.webp",
+            "sha256": "acb7decf05e02519f8b1333a34b3a90ae6619b8cedba8da7ed83feff36ea0912",
+            "bytes": 122870
+          },
+          {
+            "relativePath": "art/deck1.webp",
+            "sha256": "32f1309eb431243affbb2eabc409f3969759cefffd1d3b8cdb2293a29121ca17",
+            "bytes": 104696
+          },
+          {
+            "relativePath": "art/deck2.webp",
+            "sha256": "e5630eddc723de512cd582f8d714ddf8bf95f2a4753713b6e82da261740606a4",
+            "bytes": 105444
+          },
+          {
+            "relativePath": "art/deck3.webp",
+            "sha256": "9e62d1df41a1fd3152f2effe04be4428e41c4fa928c2cac3af7adb1ce8b14762",
+            "bytes": 118986
+          },
+          {
+            "relativePath": "art/deck4.webp",
+            "sha256": "b76575e7c2d6508e746d914a8379fb186e8d395b98ae1cd37b1bf1252ac46fcc",
+            "bytes": 119968
+          },
+          {
+            "relativePath": "art/felt.webp",
+            "sha256": "a908ba41d1f29d65d166b9b428594de75413752d19dd6fe9ae68ddc92101ae76",
+            "bytes": 82774
+          },
+          {
+            "relativePath": "art/formica.webp",
+            "sha256": "268793e4d2ce904c04e5de39a0f9c328e387cb3114fbca4caf2e43dcedca6b61",
+            "bytes": 67318
+          },
+          {
+            "relativePath": "art/game0.webp",
+            "sha256": "a9eab9ba228b62ae9df43b1316f6ad8113111ab45fb38a113c0c57b10c928d37",
+            "bytes": 126906
+          },
+          {
+            "relativePath": "art/game1.webp",
+            "sha256": "f820d08b6f429d104bbfc914c20e8f9fe28781fc5f2b77124d67faa274675c63",
+            "bytes": 105180
+          },
+          {
+            "relativePath": "art/game2.webp",
+            "sha256": "4f02602ada27c24918d1803501e0eb7acb6c74bcd446211be8d6edba69d89710",
+            "bytes": 90786
+          },
+          {
+            "relativePath": "art/game3.webp",
+            "sha256": "399ac64438fb69a474e6522864182de18a7befba6100a831b8599daf3214ecd0",
+            "bytes": 103834
+          },
+          {
+            "relativePath": "art/game4.webp",
+            "sha256": "1c207d80e30daa114e689c761a72770ad8592febeaded3e2a19f1782c6616f6c",
+            "bytes": 83164
+          },
+          {
+            "relativePath": "art/labels.webp",
+            "sha256": "8e9f005fc24ff772862e3d85847cf23d5404ea0941d7c0c09bd9e8815d6fb394",
+            "bytes": 186492
+          },
+          {
+            "relativePath": "art/mat.webp",
+            "sha256": "46a6214aa5882533f03e1ff6933861cb796b3f9fd64226dbe39c89101db479bd",
+            "bytes": 240392
+          },
+          {
+            "relativePath": "art/mesh.webp",
+            "sha256": "ac35529bab2302f5faa47f6d3d7259692c0a6de6dfd2d5ace24390265d670870",
+            "bytes": 16136
+          },
+          {
+            "relativePath": "art/metal.webp",
+            "sha256": "96ad9bc252e23bbf3f70f90131f878de524cfc1c80041c6a466fb5dbfee44957",
+            "bytes": 66272
+          },
+          {
+            "relativePath": "art/mural.webp",
+            "sha256": "3296f6819ebc6abdf2b4544352bb386cfc200742c9057f3bbfcbbea3c52e6ddf",
+            "bytes": 535646
+          },
+          {
+            "relativePath": "art/paint.webp",
+            "sha256": "fdcd27dcb200fed15477f9c71171fc6017122b983c0015fd7d0ca641a01ad98f",
+            "bytes": 64308
+          },
+          {
+            "relativePath": "art/poster0.webp",
+            "sha256": "73a36fb7bf227a2776715a69a767fffa35ec34bfa5ad6bfc784178ae3503cbf8",
+            "bytes": 166608
+          },
+          {
+            "relativePath": "art/poster1.webp",
+            "sha256": "13d05100d6a2eb02f9a1b36701b7047d1023638c8cb5e70aae7507e9cc41acb6",
+            "bytes": 199468
+          },
+          {
+            "relativePath": "art/poster2.webp",
+            "sha256": "b77cd4e241c64a17b8b0518913a129896f59e4dfdc9413ae8a885fd9b06101a5",
+            "bytes": 152392
+          },
+          {
+            "relativePath": "art/poster3.webp",
+            "sha256": "2c91aafa01fa5bfd5dad658e41c23efa42feb7cbbc4e8c418c7e7acc3882de61",
+            "bytes": 168750
+          },
+          {
+            "relativePath": "art/poster4.webp",
+            "sha256": "699bcda2704d3c2bc9256813061ac247aa724efc71de5b1d68599ea4ada75fa0",
+            "bytes": 166842
+          },
+          {
+            "relativePath": "art/price.webp",
+            "sha256": "82978f13e6a34218813be42b4f889e398694d1780013f51e046807da93d1df8f",
+            "bytes": 110984
+          },
+          {
+            "relativePath": "art/rubber.webp",
+            "sha256": "9e9bd75c7b74a358368b8f4f1e032bff042487779ca5a777e291971bf88287cf",
+            "bytes": 67066
+          },
+          {
+            "relativePath": "art/side0.webp",
+            "sha256": "b42992e736a543f50ef73f947306fcd3e0efa375da4bc0ae00f0d7928e434a3f",
+            "bytes": 359302
+          },
+          {
+            "relativePath": "art/side1.webp",
+            "sha256": "652b25bde19eab01510803abedde69353a7fb25ecb28fd26ad3774c58618fa0e",
+            "bytes": 300632
+          },
+          {
+            "relativePath": "art/side2.webp",
+            "sha256": "b064b730bc05f8b275749f6e3ee92ffbfe2ee163748b2d95628ece2ea2d1953c",
+            "bytes": 302184
+          },
+          {
+            "relativePath": "art/side3.webp",
+            "sha256": "7dc257b76b314bf029f664d8ba3980d3f4fe2c19676693ef6d6110538e435761",
+            "bytes": 265856
+          },
+          {
+            "relativePath": "art/side4.webp",
+            "sha256": "7661200cedb083644ec8f6d852fbf35a54ebc1ee60701e4e0f821724e09a28e5",
+            "bytes": 255870
+          },
+          {
+            "relativePath": "art/street.webp",
+            "sha256": "ee2ebebb0c8a0b1317b73c8edb21af8154c571e6042856b5aaff6c25b913a8c5",
+            "bytes": 251358
+          },
+          {
+            "relativePath": "art/title0.webp",
+            "sha256": "16d9c989f8cd898916716c2bfdedb4ea0c9f504883be2ffb11d832130a9c270e",
+            "bytes": 63692
+          },
+          {
+            "relativePath": "art/title1.webp",
+            "sha256": "0937aa1e0274d5055dd9015ff1e21a5e90820fac4856206f050a142812e2ded6",
+            "bytes": 61830
+          },
+          {
+            "relativePath": "art/title2.webp",
+            "sha256": "14e1206513644da276f0599b83183074c6773f94c679d39c0c1f6efb8f2a72db",
+            "bytes": 62498
+          },
+          {
+            "relativePath": "art/title3.webp",
+            "sha256": "23c73db7ec20a71278a37df835186260c219a76e2484a26984d87df11e3415a9",
+            "bytes": 41708
+          },
+          {
+            "relativePath": "art/title4.webp",
+            "sha256": "c46ec20271c2aa38e623ee7ab1ef374bad1b42e6962397257d7cfe43a695c18c",
+            "bytes": 35226
+          },
+          {
+            "relativePath": "art/tokens.webp",
+            "sha256": "8d32aa2806c38f6166223eb2dea21e540b6497bb1597f65e7c3cc652c8a5df04",
+            "bytes": 44586
+          },
+          {
+            "relativePath": "art/walnut.webp",
+            "sha256": "cd0abe7382ed0b49080e62ddfbb46991c490afc22c40ee388433b7aae43caad6",
+            "bytes": 42428
+          }
+        ]
+      },
+      "route": "Entrance → first cabinet bank → around the feature cabinet → second cabinet bank → counter alcove → return view toward the entrance.",
+      "webgl": "WebGL 2",
+      "preview": "entries/astra63-12/preview.jpg",
+      "failed": false,
+      "reason": "",
+      "hostFetchAssets": [
+        "vendor/THREE-LICENSE.txt",
+        "room.pack",
+        "art/carpet.webp",
+        "art/crest.webp",
+        "art/deck0.webp",
+        "art/deck1.webp",
+        "art/deck2.webp",
+        "art/deck3.webp",
+        "art/deck4.webp",
+        "art/felt.webp",
+        "art/formica.webp",
+        "art/game0.webp",
+        "art/game1.webp",
+        "art/game2.webp",
+        "art/game3.webp",
+        "art/game4.webp",
+        "art/labels.webp",
+        "art/mat.webp",
+        "art/mesh.webp",
+        "art/metal.webp",
+        "art/mural.webp",
+        "art/paint.webp",
+        "art/poster0.webp",
+        "art/poster1.webp",
+        "art/poster2.webp",
+        "art/poster3.webp",
+        "art/poster4.webp",
+        "art/price.webp",
+        "art/rubber.webp",
+        "art/side0.webp",
+        "art/side1.webp",
+        "art/side2.webp",
+        "art/side3.webp",
+        "art/side4.webp",
+        "art/street.webp",
+        "art/title0.webp",
+        "art/title1.webp",
+        "art/title2.webp",
+        "art/title3.webp",
+        "art/title4.webp",
+        "art/tokens.webp",
+        "art/walnut.webp"
       ]
     }
   ]

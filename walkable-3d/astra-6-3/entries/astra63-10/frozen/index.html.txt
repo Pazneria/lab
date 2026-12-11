@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>The Heron Room · Westfell Library</title>
+<meta name="theme-color" content="#191813">
+<style>
+:root{color-scheme:dark;font-family:system-ui,sans-serif;background:#1d1d18;color:#fff2d9}
+*{box-sizing:border-box}
+body,html{margin:0;width:100%;height:100%;overflow:hidden;overscroll-behavior:none;user-select:none}
+canvas{display:block;width:100%;height:100%;cursor:grab;outline:none;touch-action:none}
+canvas:active{cursor:grabbing}
+#loading{position:absolute;inset:0;z-index:10;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;background:radial-gradient(ellipse at 48% 43%,#3b4034,#1a211d 73%);transition:opacity .48s;pointer-events:none}
+#loading.off{opacity:0}
+h1{font:normal clamp(30px,5vw,64px) Georgia,serif;margin:.17em 0 .47em;letter-spacing:-.04em}
+#loading b{color:#d5b884;text-transform:uppercase;font-size:10px;letter-spacing:.34em}
+#status{font:italic 16px Georgia,serif;color:#dac8ac;max-width:min(90%,490px);line-height:1.55}
+#hud{position:absolute;bottom:max(18px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);display:flex;align-items:center;justify-content:center;gap:18px;max-width:96vw;transition:opacity .38s;white-space:nowrap;background:#15140fe0;border:1px solid #d7bc814a;box-shadow:0 4px 20px #0003;border-radius:8px;padding:12px 16px;pointer-events:none;font-size:12px;color:#e6daca}
+#hud span{display:flex;align-items:center;gap:5px}
+kbd{font:600 11px system-ui;color:#fff1ce;border:1px solid #c7ad7a62;border-radius:4px;padding:2px 5px;background:#eed5a112;min-width:20px;text-align:center}
+#hud.hidden{opacity:0}
+button{background:#15140fd9;border:1px solid #d7bc815e;color:#f3e3c6;font:500 13px system-ui;line-height:1;border-radius:50%;height:33px;width:33px;cursor:pointer}
+button:hover,button:focus-visible{background:#3a392a}
+#tools{position:absolute;right:16px;top:16px;display:flex;gap:6px;transition:opacity .25s}
+#tools.inactive{opacity:0;pointer-events:none}
+#joy{display:none;border:1px solid #f6db9b91;width:104px;height:104px;border-radius:50%;position:absolute;pointer-events:none;align-items:center;justify-content:center;transform:translate(-50%,-50%);background:#1c211c22}
+#nub{background:#ead7abb8;width:38px;height:38px;border-radius:50%}
+#hud .touch{display:none}
+@media(max-width:800px){#hud{gap:8px;padding:9px 10px;flex-wrap:wrap;white-space:normal;width:max-content}#hud span{font-size:11px}}
+@media(pointer:coarse){#hud .touch{display:flex}#hud .desk{display:none}}
+</style>
+</head>
+<body>
+<canvas id="view" tabindex="0" aria-label="First-person library. Click for mouse look or drag. Use WASD to walk, Shift to move faster, R to reset and H for help."></canvas>
+<div id="loading"><b>Westfell Library</b><h1>The Heron Room</h1><div id="status">Opening the reading room…</div></div>
+<div id="hud">
+ <span class="desk"><kbd>W A S D</kbd> Walk</span>
+ <span class="desk">Click to look · or drag</span>
+ <span class="desk"><kbd>Shift</kbd> Brisk</span>
+ <span class="desk"><kbd>R</kbd> Reset</span>
+ <span class="desk"><kbd>Esc</kbd> Release</span>
+ <span class="desk"><kbd>H</kbd> Help</span>
+ <span class="touch">Drag left to walk · right to look · ↺ to reset</span>
+</div>
+<div id="tools">
+ <button id="reset" aria-label="Reset position" title="Return to entrance (R)">↺</button>
+ <button id="help" aria-label="Controls" title="Show controls (H)">?</button>
+</div>
+<div id="joy"><div id="nub"></div></div>
+<script>
+if (location.protocol === 'file:') {
+ document.getElementById('status').textContent =
+ 'Open a terminal in this folder and run python3 -m http.server 8310 --bind 127.0.0.1, then visit http://127.0.0.1:8310/.';
+}
+</script>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
