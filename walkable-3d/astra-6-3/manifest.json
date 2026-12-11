@@ -1,5 +1,5 @@
 {
-  "message": "12 of 22 Astra 6.3 scenes. These are unscored previews; the existing comparisons and votes are unchanged.",
+  "message": "17 of 22 Astra 6.3 results: 16 playable, 1 failed to launch. These are unscored previews; the existing comparisons and votes are unchanged.",
   "entries": [
     {
       "id": "astra63-01",
@@ -525,6 +525,70 @@
         "art/tokens.webp",
         "art/walnut.webp"
       ]
+    },
+    {
+      "id": "astra63-13",
+      "title": "Mountain cable-car station",
+      "promptId": "13",
+      "htmlSha256": "a78cab1f262200012776103201a022364543cfaf25de54537738f54d38304c6f",
+      "readySelector": "canvas",
+      "resources": {},
+      "route": "Entrance → wheel equipment → along the stationary cabin's loading platform → covered lookout → return view toward the terminal → entrance.",
+      "webgl": "WebGL 2",
+      "preview": "entries/astra63-13/preview.jpg",
+      "failed": false,
+      "reason": ""
+    },
+    {
+      "id": "astra63-14",
+      "title": "Ceramics workshop",
+      "promptId": "14",
+      "htmlSha256": "a1b1550594f5c6811d2ad63d72391655f7c3426b345353177d7b6d6da336b741",
+      "readySelector": "canvas",
+      "resources": {},
+      "route": "Entrance → around the workbench → pottery shelves → sheltered glazing area → kiln courtyard → return view through the workshop → entrance.",
+      "webgl": "WebGL 2",
+      "preview": "entries/astra63-14/preview.jpg",
+      "failed": false,
+      "reason": ""
+    },
+    {
+      "id": "astra63-15",
+      "title": "RPG hero’s bedroom and walk-in wardrobe",
+      "promptId": "15",
+      "htmlSha256": "bf74a0da63ff390fce1d7260263e7929a80a4aa5851dd2b48fcefa2e17a9f110",
+      "readySelector": "canvas",
+      "route": "Entrance → bedside and personal keepsakes → inside the walk-in wardrobe → map/work desk → return view through the bedroom → entrance.",
+      "webgl": "WebGL 2",
+      "failed": true,
+      "reason": "The original build stops with ReferenceError: sin is not defined, both in the viewer and on a direct launch. No repairs.",
+      "resources": {}
+    },
+    {
+      "id": "astra63-16",
+      "title": "Witch’s cottage with little greenhouse",
+      "promptId": "16",
+      "htmlSha256": "4b6a59b90e2cd273f5bcdbce6f9b183e9c7b4e4178498fcd1bf11da73e266694",
+      "readySelector": "canvas",
+      "resources": {},
+      "route": "Entrance → kitchen work surface → magical workbench → workroom shelves → inside the little greenhouse → return view toward the kitchen → entrance.",
+      "webgl": "WebGL 2",
+      "preview": "entries/astra63-16/preview.jpg",
+      "failed": false,
+      "reason": ""
+    },
+    {
+      "id": "astra63-17",
+      "title": "Retired adventurer’s tavern room",
+      "promptId": "17",
+      "htmlSha256": "8b12a56f55946004d81e4d3d7e31020707848d5282a7a511c0032c7abeeec5a0",
+      "readySelector": "canvas",
+      "resources": {},
+      "route": "Entrance → living furniture and repurposed keepsake → study/storage alcove → covered balcony or inn corridor → return view toward the living/sleeping room → entrance.",
+      "webgl": "WebGL 2",
+      "preview": "entries/astra63-17/preview.jpg",
+      "failed": false,
+      "reason": ""
     }
   ]
 }
