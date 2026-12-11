@@ -1,0 +1,100 @@
+{
+  "message": "First 6 of 22 Astra 6.3 scenes. These are unscored previews; the existing comparisons and votes are unchanged.",
+  "entries": [
+    {
+      "id": "astra63-01",
+      "title": "Autumn station",
+      "promptId": "01",
+      "htmlSha256": "58124c3984b1a1a2230d061dcc43069f0d42f7d683c987df7abbfb2e95c49f3c",
+      "readySelector": "canvas",
+      "resources": {},
+      "route": "Entrance → waiting room → covered platform → track crossing → woodland footpath → view back toward the station.",
+      "webgl": "WebGL 2",
+      "preview": "entries/astra63-01/preview.jpg",
+      "failed": false,
+      "reason": "",
+      "compressedParts": [
+        "scene-01.bin",
+        "scene-02.bin"
+      ]
+    },
+    {
+      "id": "astra63-02",
+      "title": "Night market",
+      "promptId": "02",
+      "htmlSha256": "ad1ca6d303a6d854294dc444c83af06ab9ee5e18569397009282b7b971cd888b",
+      "readySelector": "canvas",
+      "resources": {},
+      "route": "Courtyard entrance → between all four stalls → beneath an awning → passage → tea counter → return.",
+      "webgl": "WebGL 2",
+      "preview": "entries/astra63-02/preview.jpg",
+      "failed": false,
+      "reason": "",
+      "compressedParts": [
+        "scene-01.bin",
+        "scene-02.bin",
+        "scene-03.bin"
+      ]
+    },
+    {
+      "id": "astra63-03",
+      "title": "Desert observatory",
+      "promptId": "03",
+      "htmlSha256": "1c356f5a84bb720c3ca494a1f0e024cd5c84ce16a09302b6d7031b0bd2a6b844",
+      "readySelector": "canvas",
+      "resources": {},
+      "route": "Entrance passage → circle the instrument → terrace edge → look back → return.",
+      "webgl": "WebGL 2",
+      "preview": "entries/astra63-03/preview.jpg",
+      "failed": false,
+      "reason": "",
+      "compressedParts": [
+        "scene-01.bin",
+        "scene-02.bin"
+      ]
+    },
+    {
+      "id": "astra63-04",
+      "title": "Old greenhouse",
+      "promptId": "04",
+      "htmlSha256": "b9db12753ef3e522184ef14c5c77d624a9126a2778b53754cab72fa9bfa05711",
+      "readySelector": "canvas",
+      "resources": {},
+      "route": "Threshold → first aisle → potting alcove → second aisle → threshold.",
+      "webgl": "WebGL 2",
+      "preview": "entries/astra63-04/preview.jpg",
+      "failed": false,
+      "reason": "Browser blocked early autofocus; entry click obtained pointer lock, scene responded to input, reset, unloaded."
+    },
+    {
+      "id": "astra63-05",
+      "title": "Polar shelter",
+      "promptId": "05",
+      "htmlSha256": "387a6b5ccf96b7f1c4edbb658bfeca081feda5114d10b47e9f710b7ff4f62a94",
+      "readySelector": "canvas",
+      "resources": {},
+      "route": "Sheltered snow → around entrance → vestibule → inspect main room → outside return view.",
+      "webgl": "WebGL 2",
+      "preview": "entries/astra63-05/preview.jpg",
+      "failed": false,
+      "reason": "Pointer lock, input and reset observed. The close-button automation timed out under software rendering; unload verified on a separate run."
+    },
+    {
+      "id": "astra63-06",
+      "title": "Limestone cavern",
+      "promptId": "06",
+      "htmlSha256": "29a3d29b73a6d017de2ee071ad3137492fe7cc20587098cae58c954ce6f3d6fc",
+      "readySelector": "canvas",
+      "resources": {},
+      "route": "Entrance recess → dry pool-side path → arch → raised landing → look back → return.",
+      "webgl": "WebGL 2",
+      "preview": "entries/astra63-06/preview.jpg",
+      "failed": false,
+      "reason": "Use Focus scene in the Lab viewer if keys do not respond after clicking. Input and reset produced visible changes after focusing.",
+      "compressedParts": [
+        "scene-01.bin",
+        "scene-02.bin"
+      ]
+    }
+  ]
+}
