@@ -22,11 +22,21 @@ for(const e of manifest.entries){
   approvedResources[e.id]=e.resources;
   const a=node('article','card'),b=node('button','pic'),t=node('div','title'),dt=node('details'),route=node('p',null,e.route),prompt=node('a',null,'Read brief');
   b.id=e.id;b.setAttribute('aria-label','Explore '+e.title);b.onclick=()=>viewer.open(e,b,false);
-  if(e.preview){const im=node('img');im.src=e.preview;im.loading='lazy';im.alt=e.title;b.append(im)}
+  const repair=manifest.repairs?.[e.id];
+  const preview=e.preview||repair?.preview;
+  if(preview){const im=node('img');im.src=preview;im.loading='lazy';im.alt=e.title;b.append(im)}
   else b.textContent=e.failed?'Host check failed':'Preview pending';
-  if(!e.failed)b.append(node('div','open','Play scene ↗'));else b.disabled=true;
+  if(!e.failed)b.append(node('div','open','Play scene ↗'));
+  else if(repair){
+    approvedResources[repair.id]=repair.resources;
+    b.setAttribute('aria-label','Play repaired bedroom scene');
+    b.onclick=()=>viewer.open(repair,b,false);
+    b.append(node('div','open','Play repaired version ↗'));
+  }else b.disabled=true;
   t.append(node('span','num',e.promptId),node('h2',null,e.title));prompt.href='entries/'+e.id+'/launch-prompt.txt';prompt.target='_blank';prompt.rel='noopener';
   dt.append(node('summary',null,'Inspection route & original brief'),route,prompt);
-  if(e.reason)dt.append(node('p',null,e.reason));a.append(b,t,dt);$('#grid').append(a)
+  if(repair){a.append(b,t,node('small',null,'Original run failed to launch; this play button opens the repair only.'));dt.append(node('p',null,repair.note));}
+  else a.append(b,t);
+  if(e.reason)dt.append(node('p',null,e.reason));a.append(dt);$('#grid').append(a)
 }
 </script></body></html>
