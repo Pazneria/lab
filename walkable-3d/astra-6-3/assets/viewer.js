@@ -103,7 +103,8 @@ export function createViewer({base=new URL('../',import.meta.url),titleFor=entry
       const prefix = ${JSON.stringify(entry.readyTextPrefix || '')};
       const timer = setInterval(() => { const node = document.querySelector(${JSON.stringify(entry.readySelector)}); if (node && (!prefix || node.textContent.trim().startsWith(prefix))) { clearInterval(timer); send('ready'); } }, 150);
     })();`;
-    return source.replace(/<head([^>]*)>/i, `<head$1><meta http-equiv="Content-Security-Policy" content="${escapeAttribute(csp)}"><base href="${escapeAttribute(folder)}"><script>${bridge}<\/script>`);
+    if (!/<head\b[^>]*>/i.test(source)) throw Error('The frozen scene did not expose a safe policy insertion point.');
+    return source.replace(/<head\b([^>]*)>/i, `<head$1><meta http-equiv="Content-Security-Policy" content="${escapeAttribute(csp)}"><base href="${escapeAttribute(folder)}"><script>${bridge}<\/script>`);
   }
   async function open(entry, button, push = true) {
     destroy(); lastButton = button; onOpen(entry);
