@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="viewport" content="width=device-width,initial-scale=1"><meta charset="utf-8"><title>SceneBench · 6.3 Astra</title><link rel="icon" href="data:,">
+<style>
+:root{color-scheme:dark;background:#111516;color:#e8e7e3;font:16px/1.45 system-ui,sans-serif;--dim:#aeb7b9;--accent:#d0f2b3}
+*{box-sizing:border-box}body{margin:0}main{width:min(1450px,94vw);margin:3rem auto 6rem}header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1em;align-items:end;padding:1.5em 0;border-bottom:1px solid #3b4447}h1,h2,p{margin:0}h1{font:normal clamp(2.3rem,6vw,5.5rem)/1.05 Georgia,serif;letter-spacing:-.04em}h1 i{color:var(--accent)}h2{font-size:1.15rem;letter-spacing:-.025em;line-height:1.25}.sup,small,summary,.num{font:12px/1.4 ui-monospace,monospace;letter-spacing:.085em;text-transform:uppercase;color:var(--dim)}.sup{margin-bottom:.7em;color:var(--accent)}#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(335px,100%),1fr));gap:2.2em 1.2em;margin-top:2rem}#intro{max-width:480px;color:var(--dim);font-size:.95rem}.card{display:flex;flex-direction:column;gap:.7rem;align-items:stretch}.pic{background:#20282b;border:0;position:relative;overflow:hidden;display:grid;padding:0;place-items:center;border-radius:7px;aspect-ratio:16/9;color:var(--dim);width:100%}button{cursor:pointer;border:1px solid #465356;color:inherit;background:#212b2e;border-radius:6px;font:inherit;padding:.55em .85em}button:hover,button:focus-visible,.pic:hover{border-color:var(--accent);outline:1px solid var(--accent)}button:disabled{opacity:.6;cursor:auto}button:disabled:hover{outline:none}img{width:100%;height:100%;display:block;object-fit:cover}.open{position:absolute;bottom:.8rem;right:.8rem;padding:.45em .8em;border-radius:4px;background:var(--accent);color:#122115;font-size:.85rem;font-weight:700}.title{display:flex;gap:.8em;align-items:baseline}.num{color:var(--accent)}details{padding-left:2.1rem}summary{cursor:pointer;letter-spacing:.02em;text-transform:none}details p{margin:.5em 0;font-size:.9rem;color:var(--dim)}a{color:var(--accent)}dialog{background:#0d1112;color:inherit;border:0;padding:0;max-width:none;max-height:none}#viewer{width:100vw;height:100dvh}#viewer[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}#viewer::backdrop{background:#000}#scene-mount{overflow:hidden;min-height:0}iframe{display:block;width:100%;height:100%;border:0}.bar,.viewer-foot{font-size:.85rem;display:flex;gap:1em;align-items:center;justify-content:space-between;padding:.5rem .85rem;color:var(--dim)}.bar strong{color:#fafafa;font-weight:600;margin-right:auto}.viewer-foot span{display:none}#close-viewer{background:var(--accent);color:#172015}body:has(dialog[open]){overflow:hidden}#notice{margin-top:.75em;color:var(--dim)}@media(max-width:650px){main{margin-top:1rem}.viewer-foot{font-size:.72rem}.bar{font-size:.76rem}#return-focus{display:none}}
+</style>
+</head><body><main>
+<a href="../" style="display:inline-block;margin-bottom:1rem">← Back to SceneBench</a><header><div><div class="sup">Jordan’s Lab / SceneBench</div><h1>Walkable worlds <i>6.3 Astra</i></h1></div><p id="intro">Open a scene, then click inside to play. Walk with WASD, look with the mouse, and press Escape to release it. Check each scene for its reset key. Desktop recommended.</p></header>
+<p id="notice">Loading…</p><section id="grid"></section>
+</main>
+<dialog id="viewer"><div class="bar"><strong id="viewer-title"></strong><button id="retry-viewer" hidden>Retry</button><button id="return-focus">Focus scene</button><button id="grade-scene" hidden>Grade</button><button id="close-viewer">Back to scenes</button></div><div id="scene-mount"></div><div class="viewer-foot"><span></span><div id="viewer-message" role="status"></div></div></dialog>
+<dialog id="scene-grade-dialog"><label id="scene-grade-label"></label><div id="scene-grade-content"></div><button id="resume-grade">Resume</button><button id="grade-close-scene">Close</button></dialog>
+<script type="module">
+import {approvedResources} from './assets/resource-policy.js';
+import {createViewer} from './assets/viewer.js';
+const $=s=>document.querySelector(s), node=(t,c,v)=>{let e=document.createElement(t);if(c)e.className=c;if(v)e.textContent=v;return e};
+const viewer=createViewer({onReady:()=>{document.body.dataset.ready='true'},onClose:()=>{document.body.dataset.ready='false'}});
+const manifest=await fetch('manifest.json',{cache:'no-store'}).then(r=>r.json());
+$('#notice').textContent=manifest.message;
+for(const e of manifest.entries){
+  approvedResources[e.id]=e.resources;
+  const a=node('article','card'),b=node('button','pic'),t=node('div','title'),dt=node('details'),route=node('p',null,e.route),prompt=node('a',null,'Read brief');
+  b.id=e.id;b.setAttribute('aria-label','Explore '+e.title);b.onclick=()=>viewer.open(e,b,false);
+  if(e.preview){const im=node('img');im.src=e.preview;im.loading='lazy';im.alt=e.title;b.append(im)}
+  else b.textContent=e.failed?'Host check failed':'Preview pending';
+  if(!e.failed)b.append(node('div','open','Play scene ↗'));else b.disabled=true;
+  t.append(node('span','num',e.promptId),node('h2',null,e.title));prompt.href='entries/'+e.id+'/launch-prompt.txt';prompt.target='_blank';prompt.rel='noopener';
+  dt.append(node('summary',null,'Inspection route & original brief'),route,prompt);
+  if(e.reason)dt.append(node('p',null,e.reason));a.append(b,t,dt);$('#grid').append(a)
+}
+</script></body></html>
