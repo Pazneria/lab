@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#111020">
+<meta name="color-scheme" content="dark">
+<title>Night Owl • Neighborhood Arcade</title>
+<link rel="icon" href="art/crest.webp" type="image/webp">
+<link rel="preload" as="fetch" href="room.pack" crossorigin>
+<link rel="stylesheet" href="room.css">
+</head>
+<body>
+<main id="arcade" aria-label="Night Owl, an explorable arcade">
+<canvas id="room" tabindex="0" aria-label="First-person 3D arcade. Use WASD to walk, drag to look and R to reset. Press H for controls."></canvas>
+<div id="stick" hidden><i></i></div>
+<div id="loading" role="status">
+<img src="art/crest.webp" alt="" width="88" height="88">
+<strong>NIGHT OWL</strong>
+<span id="loadtext">Warming up the tubes…</span>
+</div>
+<div id="hud" hidden>
+<nav id="tools" aria-label="View controls">
+<button id="reset" title="Reset view (R)" aria-label="Reset position and view">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11a9 9 0 1 1 2.8 7M3 4v7h7"/></svg>
+</button>
+<button id="help" aria-label="Toggle controls" aria-controls="controls" title="Show controls (H)" aria-expanded="true">?</button>
+</nav>
+<section id="controls" aria-label="Movement and controls">
+<div class="desktop"><span><kbd>WASD</kbd> walk</span><span>Drag to look</span><span>Click to capture mouse</span><span><kbd>R</kbd> reset</span><span><kbd>H</kbd> controls</span></div>
+<div class="touch">Left thumb to walk · Drag right side to look</div>
+<div class="more desktop"><span><kbd>↑↓←→</kbd> look</span><span><kbd>Shift</kbd> faster</span><span><kbd>C</kbd> crouch</span><span><kbd>F</kbd> focus</span><span><kbd>Esc</kbd> release</span><span>Scroll to zoom</span></div>
+<div class="more touch">Tap the circular arrow to return to the door.</div>
+</section>
+<div id="feedback" role="status"></div>
+</div>
+<noscript>This 3D room requires JavaScript and WebGL 2.</noscript>
+</main>
+<script type="module" src="main.js"></script>
+</body>
+</html>
