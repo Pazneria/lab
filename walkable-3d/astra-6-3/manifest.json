@@ -1,5 +1,5 @@
 {
-  "message": "17 of 22 Astra 6.3 results: 16 playable, 1 failed to launch. These are unscored previews; the existing comparisons and votes are unchanged.",
+  "message": "22 of 22 Astra 6.3 results: 21 playable, 1 failed to launch. These are unscored previews; the existing comparisons and votes are unchanged.",
   "entries": [
     {
       "id": "astra63-01",
@@ -587,6 +587,77 @@
       "route": "Entrance → living furniture and repurposed keepsake → study/storage alcove → covered balcony or inn corridor → return view toward the living/sleeping room → entrance.",
       "webgl": "WebGL 2",
       "preview": "entries/astra63-17/preview.jpg",
+      "failed": false,
+      "reason": ""
+    },
+    {
+      "id": "astra63-18",
+      "title": "Starship captain’s private quarters",
+      "promptId": "18",
+      "htmlSha256": "ce2d9bcc8ff5b956c369befe6c0e011bfd122a6c6f6f3aab240388a2c13dfc95",
+      "readySelector": "canvas",
+      "resources": {},
+      "route": "Entrance → sleeping-area fittings → private study desk → observation nook and window → return view into the quarters → entrance.",
+      "webgl": "WebGL 2",
+      "preview": "entries/astra63-18/preview.jpg",
+      "failed": false,
+      "reason": "Browser blocked early autofocus. A click obtained pointer lock, input and reset worked, and the scene unloaded."
+    },
+    {
+      "id": "astra63-19",
+      "title": "Underwater researcher’s apartment",
+      "promptId": "19",
+      "htmlSha256": "5e3fac7e2fff6430983e7ff5a20d4d107488abfc03ae1d0902c6fefd226eeae7",
+      "readySelector": "canvas",
+      "resources": {},
+      "route": "Entrance → domestic living/sleeping area → research work surface → observation-window frame → reef view → return view into the apartment → entrance.",
+      "webgl": "WebGL 2",
+      "preview": "entries/astra63-19/preview.jpg",
+      "failed": false,
+      "reason": ""
+    },
+    {
+      "id": "astra63-20",
+      "title": "Traveling merchant’s wagon and camp",
+      "promptId": "20",
+      "htmlSha256": "a19f85bf2d07de8b45589fd2fe4445d390dc2d7e9210b17b5cec46da493ee3e3",
+      "readySelector": "canvas",
+      "resources": {},
+      "route": "Camp → wagon exterior and ordinary steps → tiny-home interior → organized storage/work surface → back down to camp → opened shopfront → return view into the wagon.",
+      "webgl": "WebGL 2",
+      "preview": "entries/astra63-20/preview.jpg",
+      "failed": false,
+      "reason": ""
+    },
+    {
+      "id": "astra63-21",
+      "title": "Dragon caretaker’s quarters and warm roost",
+      "promptId": "21",
+      "htmlSha256": "21560c38d56eab799418864c4969f9ea82f6f469af8a3a3f21a3cc0cbf089221",
+      "readySelector": "canvas",
+      "resources": {},
+      "route": "Entrance → modest bedroom → care gear in the service passage → floor-level roost route → perch or resting-platform construction → view back toward the small doorway → entrance.",
+      "webgl": "WebGL 2",
+      "preview": "entries/astra63-21/preview.jpg",
+      "failed": false,
+      "reason": "For sandboxing, the viewer makes the implicit HTML head explicit before adding its policy and controls. The frozen file is unchanged.",
+      "hostPathReplacements": [
+        [
+          "<html lang=\"en\">",
+          "<html lang=\"en\"><head>"
+        ]
+      ]
+    },
+    {
+      "id": "astra63-22",
+      "title": "Royal tailor’s atelier and unfinished outfit",
+      "promptId": "22",
+      "htmlSha256": "49f39667621ed5395a2d5cdac322c675c14190eea425c5fe216fe040a05d6568",
+      "readySelector": "canvas",
+      "resources": {},
+      "route": "Entrance → fitting area → fabric archive and samples → unfinished outfit from several sides → workshop bench → return view through the atelier → entrance.",
+      "webgl": "WebGL 2",
+      "preview": "entries/astra63-22/preview.jpg",
       "failed": false,
       "reason": ""
     }
