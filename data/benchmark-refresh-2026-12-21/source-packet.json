@@ -1,0 +1,214 @@
+{
+  "checked_at": "2026-12-21",
+  "cards": [
+    {
+      "id": "aa-intelligence-index-v51-2026-12-18",
+      "name": "Artificial Analysis Intelligence Index v5.1",
+      "category": "standard",
+      "question": "How did leading models score on the revised nine-test index?",
+      "tests": "Nine evaluations span knowledge, science, coding, and knowledge work.",
+      "matters": "This v5.1 launch cohort replaces components; scores are not a trend against v5.0.2.",
+      "read": "The six leaders named in the launch article, plus the leading open-weights model. Scores were about three points lower on average after the suite changed, not because existing models regressed. Effort is configuration-specific; exact run dates and matched whole-suite latency are not shown here.",
+      "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
+      "publication": "2026-12-18",
+      "label": "December 18 v5.1 launch / selected published scores",
+      "metric": [
+        "Index score",
+        "index points",
+        100
+      ],
+      "family": "aa-intelligence-index",
+      "rows": [
+        [
+          "Claude Fable 5.2 (Max)",
+          62,
+          "max"
+        ],
+        [
+          "GPT-6.3 Astra (Max)",
+          61,
+          "max"
+        ],
+        [
+          "Gemini 4 Neon (xHigh)",
+          59,
+          "xhigh"
+        ],
+        [
+          "Claude Opus 5.5 (Max)",
+          55,
+          "max"
+        ],
+        [
+          "Gemini 4 Carbon (High)",
+          55,
+          "high"
+        ],
+        [
+          "GPT-6.2 Sol (Max)",
+          54,
+          "max"
+        ],
+        [
+          "Kimi K3.1 Pro (open weights)",
+          43,
+          null
+        ]
+      ]
+    },
+    {
+      "id": "radaibench-full-ct-2026-12-15",
+      "name": "RadAIBench / full CT reports",
+      "category": "medical",
+      "question": "How many full CT reports had no major clinically actionable error?",
+      "tests": "Four models produced full reports from the same 70 CT cases (30 noncontrast chest and 40 emergency abdominal scans).",
+      "matters": "A strong score on targeted imaging questions does not imply a usable full report.",
+      "read": "Counts out of 70 at High reasoning. Models received 48 sampled axial slices per case in contact sheets, not a full 3D study or the original report. Claude Opus 5.5 judged drafts against the original radiologist reports. This is not a clinician-validated deployment or a patient outcome.",
+      "url": "https://markbekhit.com/are-radiologists-out-of-a-job/",
+      "publication": "2026-12-15",
+      "label": "70 full reports per model / high reasoning",
+      "metric": [
+        "Reports without major error",
+        "reports / 70",
+        70
+      ],
+      "rows": [
+        [
+          "GPT-6.3 Astra",
+          13,
+          "high"
+        ],
+        [
+          "Claude Fable 5.2",
+          8,
+          "high"
+        ],
+        [
+          "GPT-6.2 Astra",
+          7,
+          "high"
+        ],
+        [
+          "Gemini 4 Neon",
+          5,
+          "high"
+        ]
+      ],
+      "settings": {
+        "cases": 70,
+        "chest_cases": 30,
+        "abdominal_cases": 40,
+        "axial_slices_per_case": 48,
+        "judge": "Claude Opus 5.5"
+      }
+    },
+    {
+      "id": "physical-intelligence-pi1-throughput-2026-12-16",
+      "name": "Physical Intelligence / π₁ robot throughput",
+      "category": "physical",
+      "question": "How many successful tasks did each system complete per hour of robot wall time?",
+      "tests": "Physical Intelligence’s real-robot evaluation spans more than 300 prompts across eight environments.",
+      "matters": "Throughput includes both success and speed; it is not a success percentage or the fitted task horizon.",
+      "read": "Developer-run comparison of complete control stacks. The π policies act directly through their robot policies; GPT-6.2 Astra and Fable 5.2 use an adapted inspect-robots tool harness. Do not interpret the gap as a comparison under identical controls. Per-model cost and exact run dates are not reported for these points.",
+      "url": "https://www.pi.website/download/pi1.pdf#page=10",
+      "publication": "2026-12-16",
+      "label": "Figure 7 and §5.1 / wall-clock throughput",
+      "metric": [
+        "Successful tasks per robot hour",
+        "successes / hour",
+        35
+      ],
+      "rows": [
+        [
+          "π₁",
+          30.6,
+          null
+        ],
+        [
+          "π₀.₇",
+          9.9,
+          null
+        ],
+        [
+          "GPT-6.2 Astra",
+          4.6,
+          null
+        ],
+        [
+          "π₀.₅",
+          3.3,
+          null
+        ],
+        [
+          "Fable 5.2",
+          2.3,
+          null
+        ]
+      ],
+      "settings": {
+        "evaluation_type": "Developer-run physical robot study",
+        "language_model_harness": "Adapted inspect-robots",
+        "methodology": "https://www.pi.website/blog/pi1"
+      }
+    },
+    {
+      "id": "webdev-arena-frontend-2026-12-21",
+      "name": "WebDev Arena / Frontend / December 21",
+      "category": "frontend",
+      "question": "How do the two frontend leaders and two Flash configurations compare on preference and median cost?",
+      "tests": "Human voters compare generated web apps in the Frontend arena.",
+      "matters": "Voter preference does not measure whether browser tests pass.",
+      "read": "Four selected points from the Frontend cost frontier (not an exhaustive leaderboard). Costs are the publisher’s median USD per task. The separate overall WebDev board uses a different pool; live leaderboard ratings can move with votes.",
+      "url": "https://arena.ai/leaderboard/code/webdev/frontend",
+      "snapshot": "2026-12-21",
+      "label": "December 21 / four selected cost-frontier configurations",
+      "metric": [
+        "Frontend preference rating",
+        "rating points",
+        2100,
+        1000
+      ],
+      "family": "webdev-arena-frontend",
+      "rows": [
+        [
+          "GPT-6.3 Astra (Max)",
+          1983,
+          "max",
+          9.51
+        ],
+        [
+          "Claude Opus 5.5 (Max)",
+          1865,
+          "max",
+          8.94
+        ],
+        [
+          "DeepSeek V4.1 Flash 1214 (Max)",
+          1738,
+          "max",
+          0.27
+        ],
+        [
+          "DeepSeek V4.1 Flash 1017 (Max)",
+          1676,
+          "max",
+          0.11
+        ]
+      ]
+    }
+  ],
+  "not_charted": [
+    {
+      "url": "https://robocurve.org/blog/open-benchmark-preview/",
+      "reason": "Teleoperated demonstrations, not model outcomes."
+    },
+    {
+      "url": "https://benchmarks.xdof.ai/",
+      "reason": "Shared-task protocol documented; exact scored denominators not verified in this review."
+    },
+    {
+      "url": "https://notes.designarena.ai/methodology/",
+      "reason": "No verified comparable new Website HTML score in this review."
+    }
+  ]
+}

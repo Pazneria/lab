@@ -88,7 +88,7 @@
   function valid(data) {
     if (
       data?.schema_version !== 1 ||
-      data.cards?.length !== (data.december_14_refresh ? 97 : data.december_07_refresh ? 92 : data.november_30_refresh ? 87 : data.november_23_refresh ? 81 : data.november_16_refresh ? 75 : data.november_followup ? 69 : data.november_refresh ? 67 : data.carbon_updates ? 64 : data.weekly_refresh ? 58 : data.benchmark_updates ? 55 : data.model_updates ? 54 : data.refresh ? 52 : 39) ||
+      data.cards?.length !== (data.december_21_refresh ? 101 : data.december_14_refresh ? 97 : data.december_07_refresh ? 92 : data.november_30_refresh ? 87 : data.november_23_refresh ? 81 : data.november_16_refresh ? 75 : data.november_followup ? 69 : data.november_refresh ? 67 : data.carbon_updates ? 64 : data.weekly_refresh ? 58 : data.benchmark_updates ? 55 : data.model_updates ? 54 : data.refresh ? 52 : 39) ||
       data.first_wave_ids?.length !== 27 ||
       data.backlog?.length !== 52 ||
       data.audits?.length !== 46 ||
@@ -98,7 +98,7 @@
     if (data.refresh && (data.refresh.schema_version !== 1 ||
       data.refresh.checked_at !== "2026-10-12" || data.refresh.card_ids?.length !== 13 ||
       new Set(data.refresh.card_ids).size !== 13 ||
-      new Set(data.cards.map((c) => c.id)).size !== (data.december_14_refresh ? 97 : data.december_07_refresh ? 92 : data.november_30_refresh ? 87 : data.november_23_refresh ? 81 : data.november_16_refresh ? 75 : data.november_followup ? 69 : data.november_refresh ? 67 : data.carbon_updates ? 64 : data.weekly_refresh ? 58 : data.benchmark_updates ? 55 : data.model_updates ? 54 : 52) ||
+      new Set(data.cards.map((c) => c.id)).size !== (data.december_21_refresh ? 101 : data.december_14_refresh ? 97 : data.december_07_refresh ? 92 : data.november_30_refresh ? 87 : data.november_23_refresh ? 81 : data.november_16_refresh ? 75 : data.november_followup ? 69 : data.november_refresh ? 67 : data.carbon_updates ? 64 : data.weekly_refresh ? 58 : data.benchmark_updates ? 55 : data.model_updates ? 54 : 52) ||
       !data.refresh.card_ids.every((id) => data.cards.some((c) => c.id === id)) ||
       !Array.isArray(data.refresh.directory) ||
       !data.refresh.directory.every((c) => typeof c.name === "string" && safe(c.url) && typeof c.status === "string"))) return false;
@@ -147,6 +147,14 @@
       data.december_14_refresh.card_ids?.length !== 5 ||
       new Set(data.december_14_refresh.card_ids).size !== 5 ||
       !data.december_14_refresh.card_ids.every(id => data.cards.some(c => c.id === id))
+    )) return false;
+    if (data.december_21_refresh && (
+      !data.december_14_refresh ||
+      data.december_21_refresh.schema_version !== 1 ||
+      data.december_21_refresh.checked_at !== "2026-12-21" ||
+      data.december_21_refresh.card_ids?.length !== 4 ||
+      new Set(data.december_21_refresh.card_ids).size !== 4 ||
+      !data.december_21_refresh.card_ids.every(id => data.cards.some(c => c.id === id))
     )) return false;
     return (
       data.cards.every(
